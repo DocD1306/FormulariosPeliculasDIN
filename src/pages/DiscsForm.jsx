@@ -199,7 +199,7 @@ export default function DiscForm(){
                             required
                             aria-invalid={!!errors} 
                             className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 transition duration-150 ease-in-out"
-                        aria-describedby={errors ? "error-location" : undefined}
+                            aria-describedby={errors ? "error-location" : undefined}
                         />
                         {errors.location && (
                             <p id="error-location" className="text-red-700 bg-red-100 px-3 py-2 rounded-lg mt-2">{errors.location}</p>
